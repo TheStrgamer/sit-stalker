@@ -563,6 +563,12 @@
     "hasActiveReservation": false,
     "isAvailable": false
   },
+  "MAL11-815": {
+    "availableFrom": "2026-12-14T00:00:00.000+01:00",
+    "availableTo": "2027-07-31T00:00:00.000+02:00",
+    "hasActiveReservation": false,
+    "isAvailable": true
+  },
   "MAL11-901": {
     "availableFrom": "2028-08-01T00:00:00.000+02:00",
     "availableTo": null,
@@ -930,10 +936,10 @@
     "isAvailable": false
   },
   "MAL2-513": {
-    "availableFrom": "2027-02-06T00:00:00.000+01:00",
-    "availableTo": "2027-07-31T00:00:00.000+02:00",
+    "availableFrom": "2028-08-01T00:00:00.000+02:00",
+    "availableTo": null,
     "hasActiveReservation": false,
-    "isAvailable": true
+    "isAvailable": false
   },
   "MAL2-514": {
     "availableFrom": "2028-08-01T00:00:00.000+02:00",
@@ -1302,6 +1308,12 @@
     "isAvailable": false
   },
   "MAL5-212": {
+    "availableFrom": "2028-08-01T00:00:00.000+02:00",
+    "availableTo": null,
+    "hasActiveReservation": false,
+    "isAvailable": false
+  },
+  "MAL5-214": {
     "availableFrom": "2028-08-01T00:00:00.000+02:00",
     "availableTo": null,
     "hasActiveReservation": false,
