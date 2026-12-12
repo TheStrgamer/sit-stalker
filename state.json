@@ -2255,6 +2255,12 @@
     "hasActiveReservation": false,
     "isAvailable": false
   },
+  "MAL7-711": {
+    "availableFrom": "2027-01-15T00:00:00.000+01:00",
+    "availableTo": "2027-07-31T00:00:00.000+02:00",
+    "hasActiveReservation": false,
+    "isAvailable": true
+  },
   "MAL7-712": {
     "availableFrom": "2028-08-01T00:00:00.000+02:00",
     "availableTo": null,
