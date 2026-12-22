@@ -822,10 +822,10 @@
     "isAvailable": false
   },
   "MAL2-303": {
-    "availableFrom": "2027-01-17T00:00:00.000+01:00",
-    "availableTo": "2027-07-31T00:00:00.000+02:00",
-    "hasActiveReservation": false,
-    "isAvailable": true
+    "availableFrom": "2028-08-01T00:00:00.000+02:00",
+    "availableTo": null,
+    "hasActiveReservation": true,
+    "isAvailable": false
   },
   "MAL2-304": {
     "availableFrom": "2028-08-01T00:00:00.000+02:00",
