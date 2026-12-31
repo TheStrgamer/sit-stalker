@@ -398,7 +398,7 @@
   "MAL11-608": {
     "availableFrom": "2028-08-01T00:00:00.000+02:00",
     "availableTo": null,
-    "hasActiveReservation": true,
+    "hasActiveReservation": false,
     "isAvailable": false
   },
   "MAL11-609": {
